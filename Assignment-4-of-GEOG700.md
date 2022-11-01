@@ -1,6 +1,6 @@
-# Welcome to the Assignment 4 of GEOG700: Putting yourself out there!
+# Assignment 4 of GEOG700: Putting yourself out there!
 
-## Description of my project
+## My Research Project 
 
 The wine industry, like most industries, is vulnerable to anthropogenic climate change. The Ontario wine industry is already experiencing the effects of climate change. Grape growing seasons are becoming warmer: Ontario is transitioning from a cool climate grape growing region to an intermediate climate. More extreme weather events are also expected in Ontario, potentially damaging grapes, and having significant consequences for quality wine production. To help mitigate the effects of climate change in the wine industry, adaption measures should be investigated. Adopting precision viticulture practices would help maximize the oenological potential of Ontario vineyards. 
 
@@ -12,10 +12,12 @@ _(Monitoring vine health late summer)_
 ![Measuring BRIX with a refractometer](https://user-images.githubusercontent.com/76533913/199275648-c67c1dff-fcb7-4346-8019-4db326465c55.jpeg)
 _(Measuring BRIX with a refractometer)_
 
-## Geographical perspective
+## Geographical Perspective in Viticulture 
+
+Viticulture is a complex and multifaceted disciple. To effectively study viticulture climate, soil and water all must be considered to understand how the grapes are developing. A geographical perspective in viticulture allows for all of these variables to be woven together to help develop comprehensive solutions for the wine industry. In particular, this study will test innovative tools and techniques which have the potential to be instrumental for assessing vine health and grape maturity at vine and vineyard scales at time scales required by vineyard managers. 
 
 
-## My research background 
+## My Research Background 
 
 In my third and fourth year of undergrad, I worked on an independent project and a thesis, respectively, under the supervision of Dr. Altaf Arian. For both of these projects, I investigated Carbon movement in forests and the role of climate. 
 
