@@ -27,5 +27,5 @@ _(A research ginseng garden)_
 
 ## Working in the Hydromet lab
 
-My work is under the supervision of Dr. Richard Petrone. Dr. Petrone primary research focus is on ecohydrological processes in northern ecosystems. However, he is interested in soil – vegetation – atmosphere interactions, leading to the development of my project. As a farmer's daughter I was reluctant to move my study focus away from agriculture, thus I was intrigued by the incorporation of climatology and viticulture and ultimately decided to pursue this project. 
+My work is under the supervision of Dr. Richard Petrone. Dr. Petrone primary research focus is on ecohydrological processes in northern ecosystems. However, he is interested in soil – vegetation – atmosphere interactions, leading to the development of my project. As a farmer's daughter I was reluctant to move my research focus away from agriculture, thus I was intrigued by the incorporation of climatology and viticulture and ultimately decided to pursue this project. 
 
