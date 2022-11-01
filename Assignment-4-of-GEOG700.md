@@ -6,11 +6,23 @@ The wine industry, like most industries, is vulnerable to anthropogenic climate 
 
 The objectives of the study are to: (i) investigate the spatial variation of Brix, vine water stress, and vine vigour between three grape varieties and two vineyard locations using field measurements of Brix, leaf area index and leaf water potential and spectral signatures; (ii) determine relationships between Brix, vine water stress and vine vigour and grape spectral signatures and UAV data using vegetation indexes; and (iii) access the effect of extreme weather (heat and drought) on Brix, vine water stress and vine vigour. 
 
+![Monitoring vine health late summer ](https://user-images.githubusercontent.com/76533913/199275431-590950b6-f803-41f7-869f-0f853ec06744.jpeg)
+_(Monitoring vine health late summer)_
+
+![Measuring BRIX with a refractometer](https://user-images.githubusercontent.com/76533913/199275648-c67c1dff-fcb7-4346-8019-4db326465c55.jpeg)
+_(Measuring BRIX with a refractometer)_
+
 ## Geographical perspective
 
 
 ## My research background 
 
+In my third and fourth year of undergrad, I worked on an independent project and a thesis, respectively, under the supervision of Dr. Altaf Arian. For both of these projects, I investigated Carbon movement in forests and the role of climate. 
+
+During the summers in my undergrad, I worked as a research assistant for the Ontario Ginseng Growers Association. I actively worked in the field and lab researching ginseng replant disease worked closely with ginseng growers to monitor crop growth, health and disease pressures in ginseng gardens. In the field, I set up and facilitated long term research of replant disease and minor use trials for the development of pesticides for the ginseng industry.
+
+![A research ginseng garden](https://user-images.githubusercontent.com/76533913/199279633-0316c577-8af6-4982-8146-2dde6792374e.jpeg)
+_(A research ginseng garden)_
 
 ## Working in the Hydromet lab
 
