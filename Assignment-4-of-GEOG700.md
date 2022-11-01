@@ -2,9 +2,8 @@
 
 ## My Research Project 
 
-The wine industry, like most industries, is vulnerable to anthropogenic climate change. The Ontario wine industry is already experiencing the effects of climate change. Grape growing seasons are becoming warmer: Ontario is transitioning from a cool climate grape growing region to an intermediate climate. More extreme weather events are also expected in Ontario, potentially damaging grapes, and having significant consequences for quality wine production. To help mitigate the effects of climate change in the wine industry, adaption measures should be investigated. Adopting precision viticulture practices would help maximize the oenological potential of Ontario vineyards. 
+The wine industry, like most industries, is vulnerable to anthropogenic climate change. The Ontario wine industry is already experiencing the effects of climate change. Grape growing seasons are becoming warmer: Ontario is transitioning from a cool climate grape growing region to an intermediate climate. More extreme weather events are also expected in Ontario, potentially damaging grapes, and having significant consequences for quality wine production. To help mitigate the effects of climate change in the wine industry, adaption measures should be investigated. Adopting precision viticulture practices would help maximize the oenological potential of vineyards. This study will test innovative tools and techniques which have the potential to be instrumental for assessing vine health and grape maturity at vine and vineyard scales at time scales required by vineyard managers. If successful, there is potential to transfer the technology and apply the knowledge to other crops to help develop more sustainable agricultural practices. 
 
-The objectives of the study are to: (i) investigate the spatial variation of Brix, vine water stress, and vine vigour between three grape varieties and two vineyard locations using field measurements of Brix, leaf area index and leaf water potential and spectral signatures; (ii) determine relationships between Brix, vine water stress and vine vigour and grape spectral signatures and UAV data using vegetation indexes; and (iii) access the effect of extreme weather (heat and drought) on Brix, vine water stress and vine vigour. 
 
 ![Monitoring vine health late summer ](https://user-images.githubusercontent.com/76533913/199275431-590950b6-f803-41f7-869f-0f853ec06744.jpeg)
 _(Monitoring vine health late summer)_
@@ -14,7 +13,7 @@ _(Measuring BRIX with a refractometer)_
 
 ## Geographical Perspective in Viticulture 
 
-Viticulture is a complex and multifaceted disciple. To effectively study viticulture climate, soil and water all must be considered to understand how the grapes are developing. A geographical perspective in viticulture allows for all of these variables to be woven together to help develop comprehensive solutions for the wine industry. In particular, this study will test innovative tools and techniques which have the potential to be instrumental for assessing vine health and grape maturity at vine and vineyard scales at time scales required by vineyard managers. 
+Viticulture is a complex and multifaceted disciple. To effectively study viticulture climate, soil and water all must be considered to understand how the grapes are developing. A geographical perspective in viticulture allows for all of these variables to be woven together to help develop comprehensive solutions for the wine industry. In particular, the tools developed in this project by the incorporation of the knowledge gained will increase the adaptation potential of vineyards and will help the wine industry continue to produce high quality wines. 
 
 
 ## My Research Background 
